@@ -10,7 +10,7 @@ h2{font-size:clamp(24px,5.5vw,34px);margin-bottom:10px}
 img{display:block;max-width:100%}
 a{color:var(--or)}
 .wrap{max-width:920px;margin:0 auto;padding:0 20px}
-section{padding:56px 20px;position:relative;z-index:1}
+section{padding:40px 20px;position:relative;z-index:1}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 26px;border-radius:6px;font:600 16px Inter,sans-serif;text-decoration:none;transition:transform .2s,box-shadow .2s;cursor:pointer}
 .btn-or{background:linear-gradient(135deg,var(--orf),var(--or));color:#1A1206;border:none}
 .btn-line{border:1.5px solid var(--or);color:var(--or);background:rgba(13,13,13,.4)}
@@ -99,4 +99,4 @@ footer .sign{font-style:italic;color:var(--or2);margin-top:10px}
  .rv{opacity:1!important;transform:none!important}
 }
 @media(min-width:680px){.sgal{grid-template-columns:repeat(4,1fr);gap:12px}.others-grid{grid-template-columns:1fr 1fr}}
-@media(min-width:768px){section{padding:80px 32px}}
+@media(min-width:768px){section{padding:56px 32px}}
