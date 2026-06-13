@@ -224,6 +224,8 @@ footer .sign{font-style:italic;color:var(--or2);margin-top:10px}
 .modal-pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;border:1px solid rgba(198,155,60,.3)}
 .modal-x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(198,155,60,.4);background:none;color:var(--or);font-size:19px;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .modal-x:hover{background:rgba(198,155,60,.12)}
+.modal-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.modal-actions .btn{flex:1 1 160px}
 /* ---------- Reveal ---------- */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
@@ -540,7 +542,10 @@ footer .sign{font-style:italic;color:var(--or2);margin-top:10px}
   <h3 id="cmTitle"></h3>
   <div class="modal-pics" id="cmPics"></div>
   <div id="cmBody"></div>
-  <a class="btn btn-or" href="#contact" data-close-modal>Demander un devis</a>
+  <div class="modal-actions">
+   <a class="btn btn-line" id="cmPage" href="#">Voir la page complète →</a>
+   <a class="btn btn-or" href="#contact" data-close-modal>Demander un devis</a>
+  </div>
  </div>
 </div>
 
@@ -615,7 +620,8 @@ footer .sign{font-style:italic;color:var(--or2);margin-top:10px}
   document.getElementById('cmTitle').innerHTML=d.t;
   document.getElementById('cmPics').innerHTML=d.p.map(function(ph){return '<img src="'+ph[0]+'" alt="'+ph[1]+'" loading="lazy">';}).join('');
   var PAGE={closeup:'close-up',enfants:'spectacles-enfants',aines:'magie-aines',ballons:'sculpture-ballons',ateliers:'ateliers-magie'};
-  document.getElementById('cmBody').innerHTML=d.b.map(function(t){return '<p>'+t+'</p>';}).join('')+(PAGE[key]?'<p style="margin-top:2px"><a href="'+PAGE[key]+'-a.html">Voir la page complète →</a></p>':'');
+  document.getElementById('cmBody').innerHTML=d.b.map(function(t){return '<p>'+t+'</p>';}).join('');
+  var cp=document.getElementById('cmPage');if(PAGE[key]){cp.href=PAGE[key]+'-a.html';cp.style.display='';}else{cp.style.display='none';}
   lastFocus=document.activeElement;modal.classList.add('open');modal.setAttribute('aria-hidden','false');modal.querySelector('.modal-x').focus();document.body.style.overflow='hidden';
  }
  function closeM(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(lastFocus)lastFocus.focus();}
