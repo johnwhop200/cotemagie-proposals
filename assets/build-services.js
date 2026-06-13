@@ -100,7 +100,7 @@ function page(svc, theme){
    : '<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>\n<script src="assets/sky3d.js" defer></script>\n<script src="assets/service.js" defer></script>';
  const others = SERVICES.filter(s=>s.slug!==svc.slug).map(s=>
    `   <a class="ocard" href="${s.slug}-${suf}.html"><span class="oico">${s.icon}</span><span><b>${esc(s.h1)}</b><span>${esc(s.lead).slice(0,46)}…</span></span><span class="arrow">→</span></a>`).join('\n');
- const gallery = svc.photos.map(p=>`   <img src="${p[0]}" alt="${esc(p[1])} — Côté Magie, Issoudun" loading="lazy">`).join('\n');
+ const gallery = svc.photos.map(p=>`   <img src="${p[0]}" alt="${esc(p[1])} — Côté Magie, Issoudun" width="600" height="600" loading="lazy">`).join('\n');
  const bullets = svc.bullets.map(b=>`    <li>${esc(b)}</li>`).join('\n');
  const paras = svc.paras.map(p=>`   <p>${esc(p)}</p>`).join('\n');
  const canonical = SITE + svc.slug;
