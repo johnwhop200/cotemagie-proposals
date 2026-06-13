@@ -131,7 +131,10 @@ function page(svc, theme){
 <body data-theme="${suf}">
 ${bg}
 <nav class="nav" id="nav">
- <a href="${home}" class="nav-logo">Côté Magie</a>
+ <div class="nav-left">
+  <a href="${home}" class="nav-logo">Côté Magie</a>
+  <a href="${home}" class="nav-home">&larr;&nbsp;Accueil</a>
+ </div>
  <div class="nav-links">
   <a href="${home}#prestations">Prestations</a>
   <a href="${home}#evenements">Événements</a>
