@@ -58,8 +58,7 @@ section{padding:56px 20px;position:relative;z-index:1}
 .shero .loc{color:var(--or2);font-style:italic;margin-bottom:24px}
 .shero .ctas{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 /* ---- Contenu ---- */
-.prose p{margin-bottom:16px;max-width:65ch}
-.prose p:first-of-type{font-size:18px;color:var(--ivoire)}
+.prose p{margin-bottom:16px;max-width:65ch;font-size:16px}
 .prose .tip{background:rgba(255,255,255,.04);border-left:3px solid var(--or);border-radius:6px;padding:16px 18px;margin:24px 0;color:var(--sec)}
 .prose ul{margin:16px 0 16px 4px;list-style:none}
 .prose li{padding:6px 0 6px 22px;position:relative}
